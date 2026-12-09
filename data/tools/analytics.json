@@ -25,6 +25,14 @@
     "audience": "both"
   },
   {
+    "name": "DexTrading",
+    "description": "Solana wallet analytics for traders: wallets ranked by the profit they really made, wallet tracking with buy and sell alerts, and a dated list of wallets that launch coins and sell them within an hour.",
+    "url": "https://dextrading.com",
+    "github": null,
+    "tags": ["wallet-analytics", "smart-money", "copy-trading"],
+    "audience": "user"
+  },
+  {
     "name": "Step Finance",
     "description": "Solana portfolio management dashboard. Visualize your positions, transactions, and LP holdings.",
     "url": "https://step.finance",
