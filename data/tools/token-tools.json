@@ -47,5 +47,13 @@
     "github": null,
     "tags": ["no-code", "spl", "creation"],
     "audience": "user"
+  },
+  {
+    "name": "CurveCheck",
+    "description": "Free rug-risk checker for pump.fun tokens. Scores holder concentration, creator wallet, launch-block buyers and mint/freeze authority with plain-English reasons; free JSON API and badge.",
+    "url": "https://memecoin-launch-production.up.railway.app",
+    "github": null,
+    "tags": ["pump-fun", "rug-check", "risk-score", "meme-coins", "api"],
+    "audience": "user"
   }
 ]
