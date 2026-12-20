@@ -62,5 +62,12 @@
     "url": "https://monkeytrade.pro",
     "tags": ["trading", "copy-trading", "token-discovery"],
     "audience": "user"
+  },
+  {
+    "name": "Bitpont Earn",
+    "description": "Search Solana lending markets, vaults and SOL staking options by asset or protocol before connecting a wallet. Open each product to check current rates and availability.",
+    "url": "https://www.bitpont.com/earn/solana/",
+    "tags": ["lending", "vaults", "staking"],
+    "audience": "user"
   }
 ]
