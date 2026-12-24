@@ -33,6 +33,14 @@
   "audience": "developer"
 },
   {
+    "name": "Carbium",
+    "description": "Solana RPC, DAS, WebSocket, Yellowstone gRPC and webhooks, plus a quote API and router that returns unsigned transactions for the user's own wallet.",
+    "url": "https://carbium.sh",
+    "github": "https://github.com/carbium-sh",
+    "tags": ["rpc", "api", "das", "grpc", "websocket", "webhooks"],
+    "audience": "developer"
+  },
+  {
     "name": "Shyft",
     "description": "Solana API platform with DAS, transaction parsing, and webhook support for indexing on-chain events.",
     "url": "https://shyft.to",
