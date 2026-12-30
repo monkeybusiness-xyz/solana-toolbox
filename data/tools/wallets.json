@@ -63,5 +63,13 @@
     "github": null,
     "tags": ["embedded-wallet", "auth", "web3-onboarding"],
     "audience": "developer"
+  },
+  {
+    "name": "Flick Wallet",
+    "description": "Open-source wallet for people sending and receiving SOL and USDC on arm64 phones running Android 12 or later.",
+    "url": "https://flickwallet.app",
+    "github": "https://github.com/xianwen/flickwallet",
+    "tags": ["mobile", "android", "open-source"],
+    "audience": "user"
   }
 ]
