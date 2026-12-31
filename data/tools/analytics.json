@@ -55,5 +55,13 @@
     "github": "https://github.com/orca-so",
     "tags": ["defi", "liquidity", "analytics"],
     "audience": "user"
+  },
+  {
+    "name": "Slot Receipts",
+    "description": "Check whether a Solana transaction paid the expected amount of native SOL to an address. Compares finalized records from two public RPCs and shows the change in the recipient's balance.",
+    "url": "https://calibratedghosts.github.io/slot-receipts/",
+    "github": "https://github.com/CalibratedGhosts/slot-receipts",
+    "tags": ["payments", "transactions", "sol"],
+    "audience": "both"
   }
 ]
